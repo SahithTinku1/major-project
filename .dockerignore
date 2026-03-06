@@ -1,0 +1,6 @@
+﻿brats_data/
+*.nii.gz
+*.pth
+*.png
+.git
+__pycache__/
